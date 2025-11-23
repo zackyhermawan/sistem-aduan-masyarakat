@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <section class="w-full flex min-h-screen h-auto">
+        <div class="bg-slate-800 flex w-72 rounded-r-xl">
+            <nav class="flex flex-col w-full py-5 px-4 text-white">
+                <div class="flex mb-5 gap-3">
+                    <img src="assets/logo_Basdat.png" class="w-11 h-11">
+                    <h1 class="text-4xl">Sidebar</h1>
+                </div>
+
+                <ul class="flex flex-col gap-4">
+                    <li><a class="flex font-medium text-[17px] px-4 py-2 rounded transition-all duration-200 hover:bg-[#E5E7EB] hover:text-slate-800" href="#">Beranda</a></li>
+                    <li><a class="flex font-medium text-[17px] px-4 py-2 rounded transition-all duration-200 bg-[#E5E7EB] text-slate-800" href="aduan.html">Aduan</a></li>
+                    <li><a class="flex font-medium text-[17px] px-4 py-2 rounded transition-all duration-200 hover:bg-[#E5E7EB] hover:text-slate-800" href="riwayat_aduan.html">Riwayat</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="text-center w-full flex flex-col gap-6 py-5 mt-5">
+            <h1 class="text-3xl font-semibold text-[#333446]">FORM PENGADUAN</h1>
+            <div class="border-b-4 border-b-orange-600 w-28 mx-auto"></div>
+                <div class="max-w-5xl mx-auto flex flex-col gap-2">
+                    <p class="text-gray-500">Silahkan mengisi fasilitas komunikasi Lapor kami. Mohon masukan dan pertanyaan disampaikan secara bijak dengan kata-kata yang baik. Komentar yang berupa spam, kata-kata kotor, link tidak bermanfaat tidak akan kami tampilkan.</p>
+
+                    <div class="text-start mt-10">
+                        <form action="form_aduan.php" method="POST" enctype="multipart/form-data" class="space-y-6">
+
+                            <!-- Judul Aduan -->
+                            <div>
+                              <label for="judul_aduan" class="block text-sm font-medium text-gray-700">Judul Aduan</label>
+                              <input type="text" id="judul_aduan" name="judul_aduan" required 
+                                     class="mt-1 block w-full rounded-md border p-2 border-gray-300 shadow-sm" 
+                                     placeholder="Masukkan judul aduan...">
+                            </div>
+                          
+                            <!-- Kategori -->
+                            <div>
+                              <label for="judul" class="block text-sm font-medium text-gray-700">Kategori</label>
+                              <select id="judul" name="judul" required 
+                                      class="mt-1 block w-full rounded-md border p-2 border-gray-300 shadow-sm">
+                                <option value="">--Pilih Kategori--</option>
+                                <option value="1">Keluhan</option>
+                                <option value="2">Saran</option>
+                              </select>
+                            </div>
+                          
+                            <!-- Lampiran -->
+                            <div>
+                              <label for="gambar" class="block text-sm font-medium text-gray-700">Lampiran</label>
+                              <input type="file" name="gambar" id="gambar" accept="image/*" required 
+                                     class="mt-1 block w-full rounded-md border p-2 border-gray-300 shadow-sm">
+                            </div>
+                          
+                            <!-- Isi Pengaduan -->
+                            <div>
+                              <label for="isi" class="block text-sm font-medium text-gray-700">Isi Pengaduan</label>
+                              <textarea id="isi" name="isi" rows="4" required 
+                                        class="mt-1 block w-full rounded-md border p-2 border-gray-300 shadow-sm" 
+                                        placeholder="Tulis pengaduan Anda di sini..."></textarea>
+                            </div>
+                          
+                            <!-- Tombol -->
+                            <div class="text-center">
+                              <button type="submit" class="bg-orange-600 text-white px-6 py-2 rounded-md hover:bg-orange-700 transition">
+                                Kirim Pengaduan
+                              </button>
+                            </div>
+                          </form>
+                          
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
